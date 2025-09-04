@@ -1,0 +1,24 @@
+Generate Function was in controller related to dompdf 
+//  public function generate()
+    // {
+    //     // بيانات تجريبية - ممكن تجيبها من قاعدة البيانات
+    //     $items = [
+    //         ['name' => 'كشف طبي', 'qty' => 1, 'price' => 10],
+    //         ['name' => 'دواء مسكن', 'qty' => 2, 'price' => 5],
+    //     ];
+
+    //     $subtotal = collect($items)->sum(fn($item) => $item['qty'] * $item['price']);
+    //     $total = $subtotal; // لو فيه ضريبة أو خصم تقدر تعدله
+
+    //     $data = [
+    //         'items' => $items,
+    //         'subtotal' => $subtotal,
+    //         'total' => $total,
+    //         'date' => now()->format('M d, Y, h:i A'),
+    //         'receipt_no' => '19-1001'
+    //     ];
+
+    //     $pdf = Pdf::loadView('invoice', $data);
+    //     return $pdf->stream('invoice.pdf'); // stream = عرض، download = تحميل
+    // }
+it doesn't improve smoothly arabic
